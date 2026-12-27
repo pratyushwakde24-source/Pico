@@ -1,0 +1,14 @@
+[
+  { "id": "svalbard", "name": "Svalbard", "region": "Norway (Arctic)", "lat": 78.2298, "lon": 15.4078, "altM": 460, "antennaType": "S/X-Band 13m" },
+  { "id": "troll", "name": "Troll", "region": "Antarctica", "lat": -72.0114, "lon": 2.535, "altM": 1275, "antennaType": "S/X-Band 7.3m" },
+  { "id": "mcmurdo", "name": "McMurdo", "region": "Antarctica", "lat": -77.8419, "lon": 166.6863, "altM": 200, "antennaType": "S/X/Ka 10m" },
+  { "id": "goldstone", "name": "Goldstone", "region": "California, USA", "lat": 35.4267, "lon": -116.89, "altM": 900, "antennaType": "DSN 34m" },
+  { "id": "madrid", "name": "Madrid", "region": "Spain", "lat": 40.4314, "lon": -4.2481, "altM": 800, "antennaType": "DSN 34m" },
+  { "id": "canberra", "name": "Canberra", "region": "Australia", "lat": -35.4014, "lon": 148.9817, "altM": 680, "antennaType": "DSN 34m" },
+  { "id": "kiruna", "name": "Kiruna", "region": "Sweden", "lat": 67.8571, "lon": 20.9643, "altM": 390, "antennaType": "S/X-Band 15m" },
+  { "id": "kourou", "name": "Kourou", "region": "French Guiana", "lat": 5.2514, "lon": -52.8047, "altM": 20, "antennaType": "S/X-Band 15m" },
+  { "id": "hartebeesthoek", "name": "Hartebeesthoek", "region": "South Africa", "lat": -25.8871, "lon": 27.6854, "altM": 1540, "antennaType": "S/X-Band 12m" },
+  { "id": "alice-springs", "name": "Alice Springs", "region": "Australia", "lat": -23.758, "lon": 133.882, "altM": 550, "antennaType": "S/X-Band 7.3m" },
+  { "id": "dongara", "name": "Dongara", "region": "Western Australia", "lat": -29.0462, "lon": 115.349, "altM": 40, "antennaType": "S/X-Band 7.3m" },
+  { "id": "fairbanks", "name": "Fairbanks", "region": "Alaska, USA", "lat": 64.8594, "lon": -147.8492, "altM": 200, "antennaType": "S/X-Band 11m" }
+]

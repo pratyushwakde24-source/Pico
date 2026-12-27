@@ -1,0 +1,6 @@
+{
+  "name": "OrbitWeaver",
+  "description": "AI-powered pico-satellite constellation designer, real-time SGP4 orbital simulator, and autonomous mission planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
